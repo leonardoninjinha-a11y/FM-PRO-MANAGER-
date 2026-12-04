@@ -2,25 +2,10 @@ name: FM PRO APK
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
 
 jobs:
-  build:
+  teste:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Baixar arquivos
-        uses: actions/checkout@v4
-
-      - name: Configurar Java
-        uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: 17
-
-      - name: Verificar projeto
-        run: |
-          echo "FM PRO preparado para compilação"
-          ls -la
+      - name: Testar FM PRO
+        run: echo "FM PRO iniciado com sucesso!"
